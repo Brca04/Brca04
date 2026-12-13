@@ -1,5 +1,7 @@
 <img src="chat.svg" alt="Hi, I'm Bruno. I'm doing a Master's in Data Science at FER in Zagreb, focused on machine learning. My latest project is Bibfind: machine learning that reads bib numbers in race photos, so runners at the Zagreb Marathon can find theirs. I'm also into the security of ML models, like backdoor attacks on neural networks." />
 
+**Try Bibfind:** [bibfind.eu](https://bibfind.eu)
+
 <div align="center">
 
   <h2> Languages, Frameworks & Tools</h2>
